@@ -23,30 +23,20 @@
     }
   },
   "api_site": {
-    "dcbc1c": {
-      "name": "魔都|点播",
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-      "detail": "https://caiji.moduapi.cc"
-    },
-    "956d96": {
-      "name": "最大资源",
-      "api": "http://zuidazy.me/api.php/provide/vod/",
-      "detail": "http://zuidazy.me"
-    },
     "513239": {
       "name": "无尽",
       "api": "https://api.wujinapi.com/api.php/provide/vod/",
       "detail": "https://api.wujinapi.com"
     },
+    "2a10e9": {
+      "name": "自用源",
+      "api": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/",
+      "detail": "https://sdzyapi.com"
+    },
     "b51560": {
       "name": "非凡|CJ",
       "api": "http://api.ffzyapi.com/api.php/provide/vod",
       "detail": "http://api.ffzyapi.com"
-    },
-    "a18c84": {
-      "name": "js",
-      "api": "https://jszyapi.com/api.php/provide/vod/from/jsm3u8/at/json",
-      "detail": "https://jszyapi.com"
     },
     "f272e1": {
       "name": "爱奇艺",
@@ -128,15 +118,15 @@
       "api": "https://silidm.com/api.php/provide/vod/",
       "detail": "https://silidm.com"
     },
+    "583a00": {
+      "name": "金鹰资源",
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "detail": "https://jinyingzy.com"
+    },
     "d7e4dc": {
       "name": "暴风资源2",
       "api": "http://bf.xoxowin86cisyap.com/api.php/provide/vod",
       "detail": "http://bf.xoxowin86cisyap.com"
-    },
-    "217738": {
-      "name": "17",
-      "api": "https://api.wsyzy.net/api.php/provide/vod/",
-      "detail": "https://api.wsyzy.net"
     },
     "a549d9": {
       "name": "第一资源",
@@ -172,6 +162,11 @@
       "name": "太乙电影",
       "api": "https://ww88.taiee.xyz/api.php/provide/vod/",
       "detail": "https://ww88.taiee.xyz"
+    },
+    "77ec3e": {
+      "name": "西瓜",
+      "api": "https://caiji.xgzyapi.com/api.php/provide/vod",
+      "detail": "https://caiji.xgzyapi.com"
     },
     "22f258": {
       "name": "则奇资源",
@@ -262,6 +257,11 @@
       "name": "龙马┃资源",
       "api": "http://jhysj.jiaheyy.top/api.php/provide/vod/?",
       "detail": "http://jhysj.jiaheyy.top"
+    },
+    "ebb9d0": {
+      "name": "爱坤资源",
+      "api": "https://ikunzy.cc/api.php/provide/vod/",
+      "detail": "https://ikunzy.cc"
     },
     "ce6475": {
       "name": "吉吉资源",
