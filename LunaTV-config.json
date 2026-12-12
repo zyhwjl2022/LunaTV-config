@@ -23,35 +23,25 @@
     }
   },
   "api_site": {
-    "dcbc1c": {
-      "name": "魔都|点播",
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-      "detail": "https://caiji.moduapi.cc"
-    },
-    "faa89b": {
-      "name": "牛牛|CJ",
-      "api": "https://api.niuniuzy.me/api.php/provide/vod/",
-      "detail": "https://api.niuniuzy.me"
-    },
-    "513239": {
-      "name": "无尽",
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
-      "detail": "https://api.wujinapi.com"
-    },
     "b51560": {
       "name": "非凡|CJ",
       "api": "http://api.ffzyapi.com/api.php/provide/vod",
       "detail": "http://api.ffzyapi.com"
     },
-    "8cde0d": {
-      "name": "红牛资源",
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/at/josn/",
-      "detail": "https://www.hongniuzy2.com"
+    "15499c": {
+      "name": "最大资源",
+      "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/",
+      "detail": "https://api.zuidapi.com"
     },
     "98cc33": {
       "name": "电影天堂",
       "api": "http://dyttzyw.com/api.php/provide/vod/?ac=list",
       "detail": "http://dyttzyw.com"
+    },
+    "7ac451": {
+      "name": "虎牙采集",
+      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
+      "detail": "https://www.huyaapi.com"
     },
     "87b974": {
       "name": "U酷",
@@ -73,11 +63,6 @@
       "api": "https://360zyzz.com/api.php/provide/vod/",
       "detail": "https://360zyzz.com"
     },
-    "89bb39": {
-      "name": "天天",
-      "api": "https://cms.aijinju.com/api.php/provide/vod",
-      "detail": "https://cms.aijinju.com"
-    },
     "b605aa": {
       "name": "樱花资源",
       "api": "https://yhzy.cc/api.php/provide/vod/",
@@ -98,10 +83,15 @@
       "api": "https://ckbh1.xyz/api.php/provide/vod/?ac=list",
       "detail": "https://ckbh1.xyz"
     },
-    "51d1d4": {
-      "name": "艾丹资源",
-      "api": "http://lovedan.net/api.php/provide/vod/",
-      "detail": "http://lovedan.net"
+    "f4bde3": {
+      "name": "OK",
+      "api": "https://api.okzyw.net/api.php/provide/vod/",
+      "detail": "https://api.okzyw.net"
+    },
+    "33e10a": {
+      "name": "桃花",
+      "api": "https://thzy1.me/api.php/provide/vod",
+      "detail": "https://thzy1.me"
     },
     "379990": {
       "name": "蘑菇影视",
@@ -118,10 +108,20 @@
       "api": "https://silidm.com/api.php/provide/vod/",
       "detail": "https://silidm.com"
     },
+    "583a00": {
+      "name": "金鹰资源",
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "detail": "https://jinyingzy.com"
+    },
     "d7e4dc": {
       "name": "暴风资源2",
       "api": "http://bf.xoxowin86cisyap.com/api.php/provide/vod",
       "detail": "http://bf.xoxowin86cisyap.com"
+    },
+    "22629a": {
+      "name": "🌼蓝天┃牛牛",
+      "api": "https://niuniuzy3.com/api.php/provide/vod",
+      "detail": "https://niuniuzy3.com"
     },
     "a549d9": {
       "name": "第一资源",
@@ -168,11 +168,6 @@
       "api": "https://www.lgsrdy.com/api.php/provide/vod/",
       "detail": "https://www.lgsrdy.com"
     },
-    "0da8ce": {
-      "name": "茶杯狐",
-      "api": "https://www.cupfox.lol/api.php/provide/vod/",
-      "detail": "https://www.cupfox.lol"
-    },
     "7afdba": {
       "name": "天天动漫",
       "api": "https://www.ttdm7.me/api.php/provide/vod/",
@@ -213,10 +208,10 @@
       "api": "http://66pingguolongma.jiaheyy.top/api.php/provide/vod/?ac=list",
       "detail": "http://66pingguolongma.jiaheyy.top"
     },
-    "55be36": {
-      "name": "鹦鹉台1",
-      "api": "http://v.zimtv.cn/api.php/provide/vod/",
-      "detail": "http://v.zimtv.cn"
+    "d77685": {
+      "name": "看客网",
+      "api": "https://see95.seesee.sbs/api.php/provide/vod/",
+      "detail": "https://see95.seesee.sbs"
     },
     "5005ab": {
       "name": "影巢影视",
@@ -228,11 +223,6 @@
       "api": "http://jhysj.jiaheyy.top/api.php/provide/vod/?",
       "detail": "http://jhysj.jiaheyy.top"
     },
-    "ebb9d0": {
-      "name": "爱坤资源",
-      "api": "https://ikunzy.cc/api.php/provide/vod/",
-      "detail": "https://ikunzy.cc"
-    },
     "iptv": {
       "name": "中国电信IPTV",
       "api": "https://iptv.lchen.ac.cn:444/api.php/provide/vod/",
@@ -242,11 +232,6 @@
       "name": "吉吉资源",
       "api": "https://caiji.jjzyapi.com/api.php/provide/vod/",
       "detail": "https://caiji.jjzyapi.com"
-    },
-    "acf016": {
-      "name": "播播影院",
-      "api": "https://www.dy200.cc/api.php/provide/vod/",
-      "detail": "https://www.dy200.cc"
     },
     "2e5357": {
       "name": "八号影视",
@@ -262,6 +247,11 @@
       "name": "厂长",
       "api": "https://api.changzhang.tv/api.php/provide/vod",
       "detail": "https://api.changzhang.tv"
+    },
+    "be23fc": {
+      "name": "全球影视",
+      "api": "https://www.agmdb.com/api.php/provide/vod/",
+      "detail": "https://www.agmdb.com"
     },
     "ec1b26": {
       "name": "樱花动漫云端",
@@ -313,10 +303,20 @@
       "api": "https://hkzyw.com/api.php/provide/vod/",
       "detail": "https://hkzyw.com"
     },
-    "1785b9": {
-      "name": "维",
-      "api": "https://api.weimi11.xyz/api.php/provide/vod/",
-      "detail": "https://api.weimi11.xyz"
+    "5ec97d": {
+      "name": "西瓜资源",
+      "api": "https://xgzy.tv/api.php/provide/vod/",
+      "detail": "https://xgzy.tv"
+    },
+    "efd5ee": {
+      "name": "索尼资源",
+      "api": "https://suonizy.cc/api.php/provide/vod/",
+      "detail": "https://suonizy.cc"
+    },
+    "89c411": {
+      "name": "爱奇艺资源",
+      "api": "http://45.202.8.6:2025/api.php/provide/vod/",
+      "detail": "http://45.202.8.6:2025"
     },
     "f0b8ea": {
       "name": "开心电影",
